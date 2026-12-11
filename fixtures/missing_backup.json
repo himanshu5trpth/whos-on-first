@@ -1,0 +1,18 @@
+{
+  "tenant_id": "clinic-ops-01",
+  "subject_id": "team-primary-b",
+  "policy_version": "coverage-v2",
+  "feed_current": false,
+  "scope_complete": false,
+  "tasks": [
+    {
+      "id": "TSK-9",
+      "owner": "dr-miller",
+      "owner_available": false,
+      "backup": null,
+      "backup_authorized": false,
+      "backup_accepted": false,
+      "load": 6
+    }
+  ]
+}

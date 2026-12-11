@@ -1,0 +1,27 @@
+{
+  "tenant_id": "clinic-ops-01",
+  "subject_id": "team-primary-a",
+  "policy_version": "coverage-v2",
+  "feed_current": true,
+  "scope_complete": true,
+  "tasks": [
+    {
+      "id": "TSK-1",
+      "owner": "dr-adams",
+      "owner_available": false,
+      "backup": "dr-chen",
+      "backup_authorized": true,
+      "backup_accepted": false,
+      "load": 4
+    },
+    {
+      "id": "TSK-2",
+      "owner": "dr-chen",
+      "owner_available": true,
+      "backup": null,
+      "backup_authorized": true,
+      "backup_accepted": true,
+      "load": 2
+    }
+  ]
+}

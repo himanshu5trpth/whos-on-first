@@ -1,0 +1,12 @@
+{
+  "name": "whos-on-first",
+  "version": "0.1.0",
+  "description": "Who's On First?: An out-of-office reply is not a handoff.",
+  "author": {
+    "name": "Himanshu Tripathi"
+  },
+  "license": "MIT",
+  "skills": [
+    "./skills/coverage"
+  ]
+}

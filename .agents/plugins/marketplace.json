@@ -1,0 +1,17 @@
+{
+  "name": "whos-on-first-marketplace",
+  "owner": {
+    "name": "Himanshu Tripathi"
+  },
+  "plugins": [
+    {
+      "name": "whos-on-first",
+      "source": {
+        "source": "github",
+        "repo": "himanshu5trpth/whos-on-first"
+      },
+      "description": "Who's On First?: An out-of-office reply is not a handoff.",
+      "version": "0.1.0"
+    }
+  ]
+}
